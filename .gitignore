@@ -1,0 +1,29 @@
+# Personal-use data: the FOS and PSR terms don't allow republishing
+data/raw/fos/
+data/raw/psr/
+data/decisions/
+
+# Private notes and drafts
+docs/interview_guide.md
+docs/fos_permission_email.md
+
+# Not used in this version
+data/labels/
+python/
+
+# Python and Jupyter
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+
+# macOS, editors and Office temporary files
+.DS_Store
+.vscode/
+.idea/
+~$*
